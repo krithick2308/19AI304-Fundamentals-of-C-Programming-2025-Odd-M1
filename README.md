@@ -26,6 +26,7 @@ To build a C program that prints integer, float,character, and string literals o
 ### Step 4: 
    Stop
 # Program:
+```
 #include <stdio.h>
 int main() {
     printf("Integer Literal: %d\n", 10);
@@ -34,6 +35,7 @@ int main() {
     printf("String Literal: %s\n", "Hello, World!");
     return 0;
 }
+```
 # Output:
 <img width="1295" height="382" alt="image" src="https://github.com/user-attachments/assets/074dd9e8-9360-40c2-9ce5-14b943faeab5" />
 
