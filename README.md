@@ -69,6 +69,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
+```
 #include <stdio.h> 
 #define PI 3.14159 
 int main(){
@@ -78,6 +79,7 @@ int main(){
 
     return 0;
 }
+```
 # Output:
 <img width="1751" height="386" alt="image" src="https://github.com/user-attachments/assets/b2b33e6b-c86c-4ca6-b98c-5e429e0071ee" />
 
@@ -104,6 +106,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
+```
 #include <stdio.h>
 int main() {
     int num = 10;
@@ -116,6 +119,7 @@ int main() {
     printf("Character value: %c\n", ch);
     return 0;
 }
+```
 # Output:
 <img width="1747" height="436" alt="image" src="https://github.com/user-attachments/assets/8e3220a4-c117-4869-8415-2fce4520915e" />
 
@@ -158,6 +162,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+```
 #include <stdio.h>
 
 int main() {
@@ -188,7 +193,7 @@ int main() {
 
     return 0;
 }
-
+```
 # Output:
 <img width="1745" height="672" alt="image" src="https://github.com/user-attachments/assets/2da03f2e-3887-4634-aba9-4dc999293d32" />
 
@@ -236,6 +241,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+```
 #include <stdio.h>
 
 int main() {
@@ -257,6 +263,7 @@ int main() {
 
     return 0;
 }
+```
 # Output:
 <img width="1757" height="655" alt="image" src="https://github.com/user-attachments/assets/1ca330ca-770d-4c81-ad5f-2c19df0dab50" />
 
